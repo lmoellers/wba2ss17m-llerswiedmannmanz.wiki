@@ -1,1 +1,3 @@
-Welcome to the wba2ss17m-llerswiedmannmanz wiki!
+# Inhalt
+
+[Projektidee] (https://github.com/lmoellers/wba2ss17m-llerswiedmannmanz/wiki/Projektidee)

@@ -1,12 +1,16 @@
 # Projektidee
-## Problemstellung
-Die TH Köln verfügt über mehrere Informations- und Lernplattformen. Um Informationen und Termine über ein bestimmtes Modul herauszufinden müssen Studenten meist alle dieser Plattformen durchsuchen und erhalten schlussendlich keine wirkliche Auskunft. Ebenso ist eine solche Suche sehr zeitaufwendig und nervenaufreibend. Wir möchten eine Möglichkeit entwickeln diese Informationen aus den verschiedenen Quellen zu bündeln und die Suche einfacher gestalten.
 
-## Problemlösung
-Unser Ziel ist es ein Portal zu entwickeln in welchem Studenten per Schlagwortsuche Informationen zu Modulen erhalten können. Durch Angabe des Studiengangs und Semester kann schon von Vorne herein eine Vorauswahl an nützlichen Hinweisen getroffen werden. Der Zugriff soll über die CampusID erfolgen, damit nur Studenten an der TH Köln auf diesen Service zugreifen können.
+## Ernährungsplaner
+Das System soll dem Nutzer seinen Inhalt in Form von Tages-, Wochen- und Monatsplänen ausgeben können. Beispielsweise Aktivitäten und Gerichte sollen vom Nutzer eingelesen werden, schon bestehende sollen bearbeitet werden. Das System bietet auch die Möglichkeit zu Aktivitäten Notizen hinzu zufügen. Die Ausgabe ist auf das jeweilige Endgerät angepasst.
 
-## Dienstnutzer
-Das Portal soll Angaben wie Fakultät, Semester, Studiengang und Modulnamen speichern, verwalten und filtern können, sodass nur relevante Informationen angezeigt werden. Studenten können ebenso Einträge verfassen und auf Einträge von Anderen zugreifen.
+##Dienstgeber
+Der Dienstgeber verwaltet Daten und synchronisiert seine Datenbank mit eventuell schon vorhandenen Fitness-Apps sowie dem privaten Kalender.
 
-## Dienstanbieter
-Beiträge werden in einer Datenbank gespeichert. Auf der Startseite wird ein aktueller Newsfeed angezeigt, der vom Nutzer personalisiert werden kann. Der Webservice soll auf Node.js basieren.
+##Dienstnutzer 
+Der Dienstnutzer greift auf die Daten, die der Dienstgeber verwaltet selbstständig zu und formatiert diese. Die Inhalte werden den verschiedenen Plänen zugeordnet. Workouts werden so zum Beispiel in Monats- und Wochenplänen dargestellt, wobei Gerichte in Tagesplänen dargestellt werden.
+
+##Client(Designer)
+Es gibt noch ein zweites System welches für das Design von Tabellen zuständig ist. Hier kann der Nutzer eigene Tabellenformate erstellen, die dann für die Inhalte des Dienstgebers verwendet werden können. 
+
+##Client(Nutzer)
+Der Client kann vom Dienstnutzer eine gewünschte Formatierung von Inhalten verlangen. Zudem kann der Client auch Inhalte mit selbst einlesen. 
